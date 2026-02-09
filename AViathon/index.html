@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AViathon - SNS × AV Hackathon 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- Background Particles -->
+    <div class="particles-container"></div>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-group">
+                    <div class="logo logo-1">
+                        <!-- Upload logo-1.png to uploads folder -->
+                        <img src="uploads/logo-2.png" alt="Analytics Vidhya Logo">
+                    </div>
+                    <div class="logo logo-2">
+                        <!-- Upload logo-2.png to uploads folder -->
+                        <img src="uploads/logo-1.png" alt="SNS College Logo">
+                    </div>
+                </div>
+                
+                <nav class="navbar">
+                    <ul class="nav-links">
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#goal" class="nav-link">Goal</a></li>
+                        <li><a href="#rewards" class="nav-link">Rewards</a></li>
+                        <li><a href="#tracks" class="nav-link">Tracks</a></li>
+                        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <a href="https://forms.gle/9bEoGi7VZYntqfgS7" target="_blank" class="register-btn-nav">Register</a>
+                </nav>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-word title-word-1">AViathon</span>
+                        
+                    </h1>
+                    <p class="hero-subtitle">SNS × AV Hackathon 2026 is about to start</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-value">8L+</div>
+                            <div class="stat-label">Worth Prizes</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-value">500+</div>
+                            <div class="stat-label">Registrations</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-road"></i>
+                            </div>
+                            <div class="stat-value">6</div>
+                            <div class="stat-label">Tracks</div>
+                        </div>
+                       
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="https://forms.gle/9bEoGi7VZYntqfgS7" target="_blank" class="btn btn-primary">
+                            <span class="btn-text">Register Now</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="https://surl.li/zzujrx" target="_blank" class="btn btn-secondary">
+                            <span class="btn-text">View Map</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                    </div>
+                    
+                    <!-- Countdown Timer -->
+                    <div class="countdown-container">
+                        <h3 class="countdown-title">Hackathon Starts In</h3>
+                        <div class="countdown">
+                            <div class="countdown-item">
+                                <div class="countdown-value" id="days">30</div>
+                                <div class="countdown-label">Days</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-value" id="hours">00</div>
+                                <div class="countdown-label">Hours</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-value" id="minutes">00</div>
+                                <div class="countdown-label">Minutes</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-value" id="seconds">00</div>
+                                <div class="countdown-label">Seconds</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <!-- Upload robot-image.png to uploads folder -->
+                    <div class="robot-container">
+                        <img src="uploads/download (1).png" alt="Futuristic Robot" class="robot-img">
+                        <div class="robot-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Analytics Vidhya</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <p class="about-text">
+                            Analytics Vidhya is a Gurgaon-based AI & Data Science community founded in 2014. With <span class="highlight">2.5M+ monthly visits</span>, it has established itself as a premier platform offering insightful blogs, comprehensive courses, engaging hackathons, and job-guaranteed bootcamps. Our mission is to democratize AI knowledge and empower the next generation of data scientists and AI engineers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Goal Section -->
+    <section class="section goal" id="goal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hackathon Goal</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="goal-content">
+                <div class="goal-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="goal-card-title">Build Real-World AI Agents</h3>
+                        <ul class="goal-list">
+                            <li><i class="fas fa-robot"></i> Utilize multi-model intelligence for comprehensive solutions</li>
+                            <li><i class="fas fa-people-arrows"></i> Develop at least 2 specialized agents working in synergy</li>
+                            <li><i class="fas fa-chart-line"></i> Create meaningful impact with practical applications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Rewards Section -->
+    <section class="section rewards" id="rewards">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Rewards</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="rewards-content">
+                <div class="rewards-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-place">Winner</div>
+                            <div class="reward-amount">₹5L INR</div>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-place">Runner-up</div>
+                            <div class="reward-amount">₹2L INR</div>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-place">Top 8 Teams</div>
+                            <div class="reward-desc">Attractive Perks & Opportunities</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tracks Section -->
+    <section class="section tracks" id="tracks">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Challenge Tracks</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="tracks-grid">
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="track-title">Healthcare & Diagnostics</h3>
+                        <p class="track-desc">AI-powered solutions for medical diagnosis and healthcare optimization</p>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="track-title">Financial Analysis</h3>
+                        <p class="track-desc">Intelligent systems for market prediction and financial decision-making</p>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 class="track-title">Supply Chain Optimization</h3>
+                        <p class="track-desc">Efficient logistics and inventory management using AI</p>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="track-title">Customer Service Automation</h3>
+                        <p class="track-desc">Intelligent chatbots and support systems for enhanced customer experience</p>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="track-title">Sustainability Monitoring</h3>
+                        <p class="track-desc">AI solutions for environmental tracking and sustainable practices</p>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="track-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="track-title">Cross Domain Innovation</h3>
+                        <p class="track-desc">Creative solutions that blend multiple domains for breakthrough applications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Timeline Section -->
+    <section class="section timeline" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Event Timeline</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="timeline-day">
+                            <div class="day-number">Day 1</div>
+                            <div class="day-title">Ideation Phase</div>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Team Registration & Briefing</li>
+                            <li>Problem Statement Analysis</li>
+                            <li>Solution Ideation & Planning</li>
+                            <li>Mentor Consultation Sessions</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="timeline-day">
+                            <div class="day-number">Day 2</div>
+                            <div class="day-title"> Presentation</div>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Working Demo Development</li>
+                            <li>Prototype Deployment</li>
+                            <li>Presentation Preparation</li>
+                            <li>Final Judging & Awards</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Eligibility & Judging -->
+    <section class="section eligibility" id="eligibility">
+        <div class="container">
+            <div class="eligibility-content">
+                <div class="eligibility-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3 class="eligibility-title">Eligibility</h3>
+                        <ul class="eligibility-list">
+                            <li>UG & PG students from any recognized institution</li>
+                            <li>Team size: 4–5 members</li>
+                            <li>Interdisciplinary teams encouraged</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="judging-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3 class="judging-title">Judging Criteria</h3>
+                        <div class="judging-criteria">
+                            <div class="criterion">
+                                <div class="criterion-name">Technical Excellence</div>
+                                <div class="criterion-bar">
+                                    <div class="criterion-fill" style="width: 35%"></div>
+                                </div>
+                                <div class="criterion-percent">35%</div>
+                            </div>
+                            <div class="criterion">
+                                <div class="criterion-name">Real World Impact</div>
+                                <div class="criterion-bar">
+                                    <div class="criterion-fill" style="width: 35%"></div>
+                                </div>
+                                <div class="criterion-percent">35%</div>
+                            </div>
+                            <div class="criterion">
+                                <div class="criterion-name">Innovation</div>
+                                <div class="criterion-bar">
+                                    <div class="criterion-fill" style="width: 30%"></div>
+                                </div>
+                                <div class="criterion-percent">30%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact & Coordinator -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="coordinator-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3 class="coordinator-title">Student Coordinator</h3>
+                        <div class="coordinator-info">
+                            <div class="coordinator-name">JASVANTH C</div>
+                            <div class="coordinator-contact">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <span>+91 8122064169</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>jasvanth.c.2005@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="qr-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <h3 class="qr-title">Scan for Registration</h3>
+                        <div class="qr-code-container">
+                            <!-- Upload qr-code.png to uploads folder -->
+                            <img src="uploads/qr-code.png" alt="Registration QR Code" class="qr-img">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3 class="location-title">Location</h3>
+                        <div class="location-info">
+                            <div class="location-venue">Battlefield Dr. SNS Rajalakshmi College of Arts and Science</div>
+                            <div class="location-address">486 Thudiyalur – Saravanampatti Road, Coimbatore, Tamil Nadu – 641049</div>
+                        </div>
+                        <a href="https://surl.li/zzujrx" target="_blank" class="location-btn">
+                            <i class="fas fa-map"></i>
+                            <span>View on Map</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AViathon</div>
+                <div class="footer-text">SNS × AV Hackathon 2026</div>
+                <div class="footer-links">
+                    <a href="https://forms.gle/9bEoGi7VZYntqfgS7" target="_blank" class="footer-btn">Register Now</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                    <a href="#tracks" class="footer-link">Tracks</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2026 AViathon. All rights reserved. | Designed with <i class="fas fa-heart"></i> for the AI community.
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Back to Top Button -->
+<button class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+
+<!-- Floating Registration Button (Mobile) -->
+<a href="https://forms.gle/9bEoGi7VZYntqfgS7" target="_blank" class="floating-register-btn">
+    <i class="fas fa-user-plus"></i>
+    <span>Register</span>
+</a>
+
+<!-- Notification Toast -->
+<div class="notification-toast">
+    <div class="toast-icon">
+        <i class="fas fa-bell"></i>
+    </div>
+    <div class="toast-content">
+        <div class="toast-title">Registration Open!</div>
+        <div class="toast-message">Limited seats available. Register now!</div>
+    </div>
+    <button class="toast-close">&times;</button>
+</div>
+
+</body>
+</html>
